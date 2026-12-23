@@ -12,7 +12,7 @@
 
 | 作品 | ジャンル | ツール |
 | --- | --- | --- |
-| [褪色の島 THE FADED ISLE](https://halfsummer-gif.github.io/works/faded-isle.html)（制作中） | 一人称探索パズル | |
+| [褪色の島 THE FADED ISLE](https://halfsummer-gif.github.io/works/faded-isle.html)（制作中） | 一人称探索パズル | Godot |
 | [最後の歩哨](https://halfsummer-gif.github.io/works/last-sentinel.html) | 三人称シューティング | Unreal Engine |
 | [進化リンク](https://halfsummer-gif.github.io/works/evolution-link.html) | クリック型謎解き | Unity |
 | [Dreams of Ores](https://halfsummer-gif.github.io/works/dreams-of-ores.html) | ボードゲーム | Figma |
