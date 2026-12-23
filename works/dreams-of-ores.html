@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dreams of Ores | 羅 騏翼</title>
+<meta name="description" content="崩落のリスクを全員で共有しながら鉱山を掘り進むボードゲーム『Dreams of Ores』。">
+<link rel="canonical" href="https://halfsummer-gif.github.io/works/dreams-of-ores.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dreams of Ores | 羅 騏翼">
+<meta property="og:description" content="崩落のリスクを全員で共有しながら鉱山を掘り進むボードゲーム『Dreams of Ores』。">
+<meta property="og:url" content="https://halfsummer-gif.github.io/works/dreams-of-ores.html">
+<meta property="og:image" content="https://halfsummer-gif.github.io/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@700;900&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body style="--tone:#46151a">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site">
+  <a class="me" href="../index.html">羅 騏翼<span class="kana">（ラ キヨク）</span></a>
+  <nav aria-label="メイン"><ul>
+    <li><a href="../works/faded-isle.html">褪色の島</a></li>
+    <li><a href="../index.html#works">作品</a></li>
+    <li><a href="../index.html#about">自己紹介</a></li>
+    <li><a href="../index.html#links">リンク</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<div class="cover "><div class="wrap"><div><h1>Dreams of Ores</h1><p class="lead">探鉱者たちが競い合い、ときに協力しながら、鉱山に眠る宝を掘り出す。深く進むほど宝も危険も大きくなる。</p><dl class="facts"><div><dt>ジャンル</dt><dd>テーブルトップゲーム</dd></div><div><dt>対象</dt><dd>ボードゲームの愛好者</dd></div><div><dt>ツール</dt><dd>Figma、ボードゲーム用シミュレーター</dd></div><div><dt>担当</dt><dd>ルール、アート、テストをすべて一人で担当</dd></div></dl></div><img src="../assets/img/ores-board.webp" width="1319" height="1031" alt="鉱山マップを中心に、地質タイル、カード、爆弾、コインを並べた全体図"></div></div>
+<div class="wrap body">
+<section><div class="row"><div><h2>リスクを全員で背負う</h2><p>制作の初めに特色の異なる5案を出し、最も面白いと判断したテーマを選びました。グリッド上の移動、協力と競争の両立、リスクの共同負担が中心です。</p><p>『Deep Sea Adventure』のリスク共有の考え方を取り入れ、全員が1本の崩落トラックを共有します。他の人の手番でも、いまの危険度から目が離せません。</p></div><div class="two even sq"><figure><img src="../assets/img/ores-collapse.webp" width="537" height="517" alt="Mine collapse!と書かれた崩落進行ボード" loading=lazy><figcaption>全員で共有する崩落進行ボード</figcaption></figure><figure><img src="../assets/img/ores-tiles.webp" width="537" height="505" alt="緑の浅層タイルの上に立つプレイヤーコマ" loading=lazy><figcaption>浅層の地質タイルとプレイヤーコマ</figcaption></figure></div></div></section>
+<section><h2>手番の流れ</h2><div class="row"><ul class="plain"><li><strong>体力判定</strong>手番の始めに6面ダイスを2個振り、合計がその手番の体力になる</li><li><strong>移動</strong>隣のマスへ動く。地層の深さの差に応じて体力を使う</li><li><strong>採掘</strong>体力2を使い、自分のいるマスの地質タイルを掘る</li><li><strong>爆弾の設置</strong>体力1と爆弾1個を使い、自分のいるマスに置く</li><li><strong>盗み</strong>体力判定がちょうど2なら、体力1を使って同じマスか隣のマスのプレイヤーからコインを2枚得られる</li></ul><figure><img src="../assets/img/ores-rules.webp" width="1400" height="1307" alt="開始から手番、行動、崩落判定、終了までのフローチャート" loading=lazy><figcaption>ゲーム全体のフローチャート</figcaption></figure></div></section>
+<section><h2>プロトタイプで数値を調整する</h2><div class="text"><p>主要なルールを決めたあと、Figmaで簡単なカード、タイル、ボードを作り、ボードゲーム用シミュレーターで試しました。プレイテストを繰り返し、移動、採掘、イベントのかみ合いと数値のバランスを整えています。</p></div>
+<div class="two even"><figure><img src="../assets/img/ores-prototype.webp" width="919" height="584" alt="色の板だけで組んだ試作版の盤面" loading=lazy><figcaption>シミュレーター上の試作版</figcaption></figure><figure><img src="../assets/img/ores-figma-board.webp" width="775" height="529" alt="Figmaで作ったボードと地質タイル" loading=lazy><figcaption>Figmaで作ったボードとタイル</figcaption></figure><figure><img src="../assets/img/ores-figma-events.webp" width="914" height="609" alt="黒地に白文字のイベントカードの一覧" loading=lazy><figcaption>イベントカード</figcaption></figure><figure><img src="../assets/img/ores-events.webp" width="665" height="514" alt="完成したイベントカード、ダイス、爆弾トークン" loading=lazy><figcaption>完成版のイベントカードと爆弾トークン</figcaption></figure></div>
+<div class="two mt"><figure><img src="../assets/img/ores-characters.webp" width="912" height="315" alt="4人の探鉱者のキャラクターカード" loading=lazy><figcaption>能力の異なる4人のキャラクターカード</figcaption></figure><figure><img src="../assets/img/ores-gems.webp" width="950" height="290" alt="1から6の数字がついた宝石のデザイン" loading=lazy><figcaption>宝石のデザイン</figcaption></figure></div></section>
+<section><div class="row"><h2>これからの計画</h2><ul class="plain"><li><strong>キャラクターの拡充</strong>固有の能力をもつキャラクターを増やし、組み合わせで戦略が変わるようにする</li><li><strong>イベントの追加</strong>現在の設計方針を崩さない範囲で、段階的に加える</li><li><strong>バランス調整</strong>統計とフィードバックをもとに、強すぎる効果を調整し続ける</li></ul></div></section>
+<nav class="next" aria-label="作品間の移動"><a href="../index.html#works">作品一覧へ戻る</a><a href="composer.html">次の作品：譜師</a></nav></div>
+</main>
+<footer><span>© 2026 羅 騏翼（ラ キヨク / Qiyi Luo）</span><span>デジタルハリウッド大学院 DHGSVR26</span></footer>
+<script src="../assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最後の歩哨 LAST SENTINEL | 羅 騏翼</title>
+<meta name="description" content="光・色・配置による暗黙の誘導をテーマにした三人称シューティング『最後の歩哨』のレベルデザイン。">
+<link rel="canonical" href="https://halfsummer-gif.github.io/works/last-sentinel.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="最後の歩哨 LAST SENTINEL | 羅 騏翼">
+<meta property="og:description" content="光・色・配置による暗黙の誘導をテーマにした三人称シューティング『最後の歩哨』のレベルデザイン。">
+<meta property="og:url" content="https://halfsummer-gif.github.io/works/last-sentinel.html">
+<meta property="og:image" content="https://halfsummer-gif.github.io/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@700;900&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body style="--tone:#26292b">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site">
+  <a class="me" href="../index.html">羅 騏翼<span class="kana">（ラ キヨク）</span></a>
+  <nav aria-label="メイン"><ul>
+    <li><a href="../works/faded-isle.html">褪色の島</a></li>
+    <li><a href="../index.html#works">作品</a></li>
+    <li><a href="../index.html#about">自己紹介</a></li>
+    <li><a href="../index.html#links">リンク</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<div class="cover "><div class="wrap"><div><h1>最後の歩哨</h1><p class=en>LAST SENTINEL</p><p class="lead">『ダークソウル』のような箱庭ステージと、現代的なTPSの戦闘を組み合わせた作品。UIやテキストを使わず、暗黙の誘導でプレイヤーを動かす。</p><dl class="facts"><div><dt>ジャンル</dt><dd>サードパーソン・シューター（TPS）</dd></div><div><dt>対象</dt><dd>ソウルライク、TPSの愛好者</dd></div><div><dt>エンジン</dt><dd>Unreal Engine</dd></div><div><dt>担当</dt><dd>企画、レベルデザイン、実装を一人で担当。キャラクターとステージのモデル、テクスチャ、キャラクターアニメーションはUnreal Engineの公開素材を使用</dd></div></dl></div><img src="../assets/img/sentinel-key.webp" width="1317" height="1424" alt="廃墟に立つ兵士を墨で描いたようなキービジュアル"></div></div>
+<div class="wrap body">
+<section><h2>デモ映像</h2><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/uQWo-hAvCNE" title="『最後の歩哨』のデモンストレーション映像" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><p class="mt"><a href="https://youtu.be/uQWo-hAvCNE" target="_blank" rel="noopener">YouTubeで見る</a></p></section>
+<section><div class="row"><div><h2>設計目標</h2><p>UIやHUDなどの強い誘導をできるだけ減らした二択の分岐で、照明、色彩コントラスト、ランドマークの見えやすさといった暗黙の誘導が、プレイヤーの選択と意思決定にどう影響するかを検討しました。</p></div><figure><img src="../assets/img/sentinel-demo.webp" width="1600" height="1046" alt="ひざをつくロボットとLAST SENTINEL DEMOのロゴ" loading=lazy></figure></div></section>
+<section><h2>暗黙の誘導</h2><div class="three even"><figure><img src="../assets/img/sentinel-corridor.webp" width="897" height="563" alt="暗い空間の奥で光る通路が赤枠で示されている" loading=lazy><figcaption><strong>光</strong><br>暗い環境では、光が安心感を与えると同時に方向を示す。大門の左側の照明や、通路上部のライトなど</figcaption></figure><figure><img src="../assets/img/sentinel-gate.webp" width="1156" height="743" alt="白い壁の中で目立つ赤い大門" loading=lazy><figcaption><strong>色</strong><br>経路に目を引く色を置いて視線を集める。赤い大門がその例</figcaption></figure><figure><img src="../assets/img/sentinel-barrel.webp" width="897" height="590" alt="見下ろした床に置かれた爆発樽が赤枠で示されている" loading=lazy><figcaption><strong>配置</strong><br>敵やアイテムの置き方で誘導する。下の階に置いた爆発樽など</figcaption></figure></div></section>
+<section><h2>HPと機動性をつなげる</h2><div class="text"><p>戦闘を避けてまっすぐゴールへ向かうだけの遊び方を防ぐため、HPが減ると動きが鈍くなるようにしました。反撃するか、探索して回復するかを選ぶことになります。</p></div>
+<div class="three even"><figure><img src="../assets/img/sentinel-yard.webp" width="1129" height="587" alt="HPバーが満タンの状態で走る主人公" loading=lazy><figcaption><strong>高HP</strong><br>通常どおり走れる</figcaption></figure><figure><img src="../assets/img/sentinel-midhp.webp" width="734" height="529" alt="HPが半分ほどの主人公" loading=lazy><figcaption><strong>中HP</strong><br>閾値を下回ると移動速度が落ちる</figcaption></figure><figure><img src="../assets/img/sentinel-lowhp.webp" width="636" height="454" alt="赤みがかった画面と残りわずかなHP" loading=lazy><figcaption><strong>低HP</strong><br>走れなくなり、画面に赤いノイズがかかる</figcaption></figure></div></section>
+<section><div class="row"><div><h2>道具とアクション</h2><h3>包帯</h3><p>ステージで拾い、使うとHPを一定量回復する。</p><h3>爆発樽</h3><p>射撃や音で敵の注意を引き、樽の近くまでおびき寄せてから撃つ。広範囲に大ダメージを与え、複数の敵を一掃できる。</p><h3>主人公のアクション</h3><p>走行、しゃがみ、クライミング、ジャンプ、バックスタブ、射撃照準、爆弾投擲、宝箱の開放、アイテム収集。</p></div><div class="two even sq"><figure><img src="../assets/img/sentinel-bandage.webp" width="578" height="575" alt="物陰から下の階の樽を狙う主人公" loading=lazy><figcaption>樽に狙いを定める</figcaption></figure><figure><img src="../assets/img/sentinel-lure.webp" width="654" height="575" alt="樽が爆発して炎が上がる" loading=lazy><figcaption>射撃で爆発させる</figcaption></figure></div></div></section>
+<nav class="next" aria-label="作品間の移動"><a href="../index.html#works">作品一覧へ戻る</a><a href="evolution-link.html">次の作品：進化リンク</a></nav></div>
+</main>
+<footer><span>© 2026 羅 騏翼（ラ キヨク / Qiyi Luo）</span><span>デジタルハリウッド大学院 DHGSVR26</span></footer>
+<script src="../assets/main.js"></script>
+</body>
+</html>
